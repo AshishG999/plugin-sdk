@@ -1,0 +1,67 @@
+{
+  "name": "@agstack/plugin-sdk",
+  "version": "0.1.0",
+  "description": "Foundation SDK for the AGStack plugin ecosystem — interfaces, contracts, types, and base classes for every AGStack plugin",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src --ext .ts",
+    "clean": "rimraf dist",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "keywords": [
+    "agstack",
+    "plugin",
+    "sdk",
+    "observability",
+    "runtime",
+    "monitoring",
+    "typescript"
+  ],
+  "author": "AGStack",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AshishG999/plugin-sdk.git"
+  },
+  "homepage": "https://github.com/AshishG999/plugin-sdk#readme",
+  "bugs": {
+    "url": "https://github.com/AshishG999/plugin-sdk/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@esbuild/win32-x64": "^0.28.1",
+    "@types/node": "^20.14.0",
+    "esbuild": "^0.28.1",
+    "eslint": "^9.0.0",
+    "rimraf": "^5.0.10",
+    "tsup": "^8.3.0",
+    "typescript": "^5.6.0",
+    "vitest": "^4.1.9"
+  }
+}
